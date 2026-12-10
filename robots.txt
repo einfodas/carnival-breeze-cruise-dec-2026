@@ -1,0 +1,9 @@
+# This site is private by link only. Do not index, do not crawl.
+User-agent: *
+Disallow: /
+
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Bingbot
+Disallow: /
