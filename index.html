@@ -285,12 +285,13 @@ html[data-theme="dark"] .day-h h3 b{color:var(--dc)}
   background:var(--dc);opacity:.25;border-radius:2px}
 .rail li.done span{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px}
 .rail li.done::before{opacity:.35}
-.rail li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:8px 0;
+.rail li{display:grid;grid-template-columns:66px 1fr;gap:10px;padding:8px 0;
   align-items:baseline;position:relative;cursor:pointer}
 .rail li::before{content:"";position:absolute;left:-23px;top:12px;width:9px;height:9px;border-radius:50%;
   background:var(--card);border:1.5px solid var(--dc)}
 .rail li.fx::before{background:var(--dc)}
-.rail time{font:700 15px/1.35 var(--f-m);color:var(--ink-2);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.rail time{font:700 15px/1.35 var(--f-m);color:var(--ink-2);font-variant-numeric:tabular-nums;letter-spacing:-.01em;white-space:nowrap}
+  .ap{font-style:normal;font-size:.66em;font-weight:700;letter-spacing:.05em;margin-left:.2em;font-variant-numeric:normal}
 .rail span{font-size:15.5px;line-height:1.42}
 .rail .fx time{color:var(--accent);font-weight:700;font-size:16px}
 .rail .fx span{font-weight:600}
@@ -565,7 +566,7 @@ body.focus .hero-img{margin-top:0}
 <section id="before">
   <div class="sh">
     <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg>One thing left</h2>
-    <p>Check-in, documents and bag tags are done. Only the two beach days are still open.</p>
+    <p>Check-in, documents and bag tags are done. Only the two beach days are still open. Before you board, save this page: Share → Add to Home Screen. The whole plan is inside the one file, so it opens with no signal.</p>
   </div>
 
   <div class="card">
@@ -583,7 +584,7 @@ body.focus .hero-img{margin-top:0}
   <details>
     <summary>Already done · 6 <span class="cnt">ticked</span></summary>
     <div class="dbody">
-      <div class="row"><span class="nm">Online check-in and arrival slot <span class="ds">Booking #GR3C34. Boarding pass and bag tags in hand. The drive plan assumes 10:30.</span></span><span class="pr">Done</span></div>
+      <div class="row"><span class="nm">Online check-in and arrival slot <span class="ds">Booking #GR3C34. Boarding pass and bag tags in hand. The drive plan assumes 10:30 AM.</span></span><span class="pr">Done</span></div>
       <div class="row"><span class="nm">Passport and documents provided</span><span class="pr">Done</span></div>
       <div class="row"><span class="nm">Lot 1 Covered Parking, 325 29th Street, Galveston</span><span class="pr">$105</span></div>
       <div class="row"><span class="nm">Premium Wi-Fi for Sanjaya and Sejuti</span><span class="pr">$279.90</span></div>
@@ -605,7 +606,7 @@ body.focus .hero-img{margin-top:0}
 <section id="ports">
   <div class="sh">
     <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Port days</h2>
-    <p>Both are dock ports, so no tender boats. Both run 9:00 AM to 5:00 PM. Be at the gangway by <b>3:30 PM</b>: the ship sails at 5 and always counts its own clock.</p>
+    <p>Both are dock ports, so no tender boats. Both run 9:00 AM to 5:00 PM. Be at the gangway by <b>3:30 PM</b>: the ship sails at 5 PM and always counts its own clock.</p>
   </div>
 
   <article class="port" id="p-progreso">
@@ -628,7 +629,7 @@ body.focus .hero-img{margin-top:0}
 
     <div class="port-f">
       <b>Not this trip.</b> Chichén Itzá is $459.97 and two hours each way in the heat. Mérida, Xcambo and a cenote are good if you want culture over sand.
-      <br><br><b>In town.</b> Dollars are accepted, change comes in pesos. Carry small notes. Bargaining is normal. The sun is brutal by 11.
+      <br><br><b>In town.</b> Dollars are accepted, change comes in pesos. Carry small notes. Bargaining is normal. The sun is brutal by 11 AM.
     </div>
   </article>
 
@@ -677,27 +678,33 @@ body.focus .hero-img{margin-top:0}
       <span class="n"><i>Day</i>1</span><span class="tg travel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>Board the ship</span>
       <h3><b>Wed 23 Dec</b> · Galveston</h3></div>
     
-    <p class="day-line">Drive, park, walk on. Be on deck at 3:30 with a drink.</p>
+    <p class="day-line">Drive, park, walk on. Be on deck at 3:30 PM with a drink.</p>
     <p class="wx"><svg class="ico wx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg><b>64° / 57°</b><span>rain 30%</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></p>
     <div class="day-body">
     
     
     
     <ol class="rail">
-      <li><time>06:00</time><span>Leave Pflugerville. About 3 h 15 to Galveston, plus one stop.</span></li>
-      <li><time>09:15</time><span>Park at Lot 1, 325 29th Street. Already paid. Walk to the terminal with the carry-on.</span></li>
-      <li class="fx"><time>10:30</time><span>Arrival slot, security, check-in, board</span></li>
-      <li><time>13:30</time><span>Lunch at <a class="ref" href="#v-blueiguana">BlueIguana Cantina</a>: tacos, burritos, salsa bar. Go at 1:30, when the Lido scrum is over.</span></li>
-      <li class="fx"><time>15:00</time><span>Muster drill: watch the video, check in at your station</span></li>
-      <li class="fx"><time>15:30</time><span>Sail away from the top deck, with a pint from <a class="ref" href="#f-redfrog">RedFrog Pub</a></span></li>
-      <li><time>16:00</time><span>Camp Ocean sign-up for Aria, <a class="ref" href="#f-camp">the 6–8 group</a></span></li>
-      <li class="fx"><time>18:00</time><span>Dinner in the <a class="ref" href="#v-mdr">main dining room</a>. Ask for a table near the door, same table all week.</span></li>
-      <li><time>19:30</time><span>Welcome show in the main lounge</span></li>
-      <li><time>21:00</time><span>Family comedy at <a class="ref" href="#f-comedy">Punchliner</a></span></li>
-      <li><time>22:00</time><span>Deck movie, then a slice from <a class="ref" href="#v-pizza">Pizzeria del Capitano</a></span></li>
+      <li><time data-t="06:00">6:00<i class="ap">AM</i></time><span>Leave Pflugerville. About 3 h 15 to Galveston, plus one stop.</span></li>
+      <li><time data-t="09:00">9:00<i class="ap">AM</i></time><span>Fuel and coffee in Galveston, then straight to the parking deck</span></li>
+      <li><time data-t="09:15">9:15<i class="ap">AM</i></time><span>Park at Lot 1, 325 29th Street. Already paid. Hand the checked bags to the porter here, keep passports, medicines and the CPAP in the carry-on.</span></li>
+      <li><time data-t="09:30">9:30<i class="ap">AM</i></time><span>Walk to Pier 1, a short block from Lot 1</span></li>
+      <li class="fx"><time data-t="10:30">10:30<i class="ap">AM</i></time><span>Arrival slot, security, check-in, board</span></li>
+      <li><time data-t="12:00">12:00<i class="ap">PM</i></time><span>Cabins open: drop the bags, meet the steward, first swim with Aria</span></li>
+      <li><time data-t="13:30">1:30<i class="ap">PM</i></time><span>Lunch at <a class="ref" href="#v-blueiguana">BlueIguana Cantina</a>: tacos, burritos, salsa bar. Go at 1:30 PM, when the Lido scrum is over.</span></li>
+      <li class="fx"><time data-t="15:00">3:00<i class="ap">PM</i></time><span>Muster drill: watch the video, check in at your station</span></li>
+      <li class="fx"><time data-t="15:30">3:30<i class="ap">PM</i></time><span>Sail away from the top deck, with a pint from <a class="ref" href="#f-redfrog">RedFrog Pub</a></span></li>
+      <li><time data-t="16:00">4:00<i class="ap">PM</i></time><span>Camp Ocean sign-up for Aria, <a class="ref" href="#f-camp">the 6–8 group</a></span></li>
+      <li><time data-t="17:00">5:00<i class="ap">PM</i></time><span>Walk the ship once: <a class="ref" href="#f-sport">WaterWorks and SportSquare</a>, then deck 10 to watch Texas go</span></li>
+      <li class="fx"><time data-t="18:00">6:00<i class="ap">PM</i></time><span>Dinner in the <a class="ref" href="#v-mdr">main dining room</a>. Ask for a table near the door, same table all week.</span></li>
+      <li><time data-t="19:30">7:30<i class="ap">PM</i></time><span>Welcome show in the main lounge. Doors 30 minutes early.</span></li>
+      <li><time data-t="21:00">9:00<i class="ap">PM</i></time><span>Family comedy at <a class="ref" href="#f-comedy">Punchliner</a></span></li>
+      <li><time data-t="22:00">10:00<i class="ap">PM</i></time><span>Deck movie, then a slice from <a class="ref" href="#v-pizza">Pizzeria del Capitano</a></span></li>
+      <li><time data-t="23:00">11:00<i class="ap">PM</i></time><span>Cabin. Tomorrow is the big sea day.</span></li>
     </ol>
-    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-blueiguana">BlueIguana</a> lunch · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> at 10</p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Everything opens at once and the buffet is a scrum at noon. Eat at 1:30, and keep passports, medicines and swimsuits in the carry-on: checked bags can reach the cabin hours after you.</span></p>
+    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-blueiguana">BlueIguana</a> lunch · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> at 10 PM</p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Everything opens at once and the buffet is a scrum at noon. Eat at 1:30 PM, and keep passports, medicines and swimsuits in the carry-on: checked bags can reach the cabin hours after you.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Lot 1 is the win.</b> Hand the big bags to the porter in the parking deck and walk in with the carry-on only: passports, medicines, CPAP, swimsuits, one change of clothes. Checked bags can reach the cabin hours after you do.</span></p>
     <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Wiped out after the drive? Skip the show, order <a class="ref" href="#v-roomservice">room service</a> and sit on the balcony.</p>
   </div>
   </article>
@@ -715,20 +722,26 @@ body.focus .hero-img{margin-top:0}
     
     
     <ol class="rail">
-      <li><time>06:30</time><span>Coffee and pastries on the balcony from <a class="ref" href="#v-roomservice">room service</a>. Order it the night before.</span></li>
-      <li><time>08:00</time><span>Sea Day Brunch in the dining room: steak and eggs, eggs benedict, pancakes. Be seated by 9:30.</span></li>
-      <li><time>09:30</time><span>Camp Ocean drop-off, <a class="ref" href="#f-camp">6–8 group</a></span></li>
-      <li><time>10:00</time><span>WaterWorks: the 320 ft Twister slide, then mini golf on <a class="ref" href="#f-sport">SportSquare</a></span></li>
-      <li><time>11:30</time><span>Lunch at <a class="ref" href="#v-guys">Guy's Burger Joint</a> before the noon queue</span></li>
-      <li><time>14:00</time><span>Pool, then soft-serve at <a class="ref" href="#v-swirls">Swirls</a></span></li>
-      <li><time>15:00</time><span>Christmas Eve activities. Pick from the Hub App, or <a class="ref" href="#f-seuss">Seuss at Sea</a>.</span></li>
-      <li><time>16:30</time><span>Afternoon tea in the dining room. Sea days only, free and quiet.</span></li>
-      <li class="fx"><time>18:00</time><span>Dinner, likely Cruise Elegant. No swimwear, no ripped shirts.</span></li>
-      <li><time>19:45</time><span>Playlist show. Be seated by 19:25.</span></li>
-      <li><time>21:00</time><span>PG comedy at <a class="ref" href="#f-comedy">Punchliner</a>, then a deck movie</span></li>
+      <li><time data-t="06:30">6:30<i class="ap">AM</i></time><span>One adult only: gym or the <a class="ref" href="#f-serenity">Serenity deck</a>. The other one is on Aria duty.</span></li>
+      <li><time data-t="08:00">8:00<i class="ap">AM</i></time><span>Sea Day Brunch in the dining room: steak and eggs, eggs benedict, pancakes. Be seated by 9:30 AM.</span></li>
+      <li><time data-t="09:30">9:30<i class="ap">AM</i></time><span>Camp Ocean drop-off, <a class="ref" href="#f-camp">6–8 group</a></span></li>
+      <li><time data-t="10:00">10:00<i class="ap">AM</i></time><span>WaterWorks: the 320 ft Twister slide, then mini golf on <a class="ref" href="#f-sport">SportSquare</a></span></li>
+      <li><time data-t="11:00">11:00<i class="ap">AM</i></time><span><a class="ref" href="#f-skycourse">SkyCourse</a> ropes, while the queue is still short</span></li>
+      <li><time data-t="11:30">11:30<i class="ap">AM</i></time><span>Lunch at <a class="ref" href="#v-guys">Guy's Burger Joint</a> before the noon queue</span></li>
+      <li><time data-t="14:00">2:00<i class="ap">PM</i></time><span>Pool, then soft-serve at <a class="ref" href="#v-swirls">Swirls</a>. The pool empties at lunch, not at 2 PM.</span></li>
+      <li><time data-t="15:00">3:00<i class="ap">PM</i></time><span>Christmas Eve activities. Pick from the Hub App, or <a class="ref" href="#f-seuss">Seuss at Sea</a>.</span></li>
+      <li><time data-t="16:30">4:30<i class="ap">PM</i></time><span>Afternoon tea in the dining room. Sea days only, free and quiet.</span></li>
+      <li><time data-t="17:30">5:30<i class="ap">PM</i></time><span>Back to the cabin to dress: this is the likely Cruise Elegant night.</span></li>
+      <li class="fx"><time data-t="18:00">6:00<i class="ap">PM</i></time><span>Dinner, likely Cruise Elegant. No swimwear, no ripped shirts.</span></li>
+      <li><time data-t="19:25">7:25<i class="ap">PM</i></time><span>Be seated in the show lounge. It fills up.</span></li>
+      <li><time data-t="19:45">7:45<i class="ap">PM</i></time><span>Playlist show</span></li>
+      <li><time data-t="21:00">9:00<i class="ap">PM</i></time><span>PG comedy at <a class="ref" href="#f-comedy">Punchliner</a>, then a deck movie</span></li>
+      <li><time data-t="22:00">10:00<i class="ap">PM</i></time><span>Dive-In movie under the stars. Bring a towel.</span></li>
+      <li><time data-t="23:00">11:00<i class="ap">PM</i></time><span><a class="ref" href="#f-piano">Piano Bar 88</a>, if Aria is asleep and one of you stays behind.</span></li>
     </ol>
-    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-brunch">Sea Day Brunch</a> · <a class="ref" href="#v-guys">Guy's Burger</a> 11:30 · <a class="ref" href="#v-mdr">dining room</a> 6 PM</p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Everything popular happens at 10. Drop Aria at the kids' club first, then ride the slides. The burger line peaks at noon; the pool empties again by 14:00.</span></p>
+    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-brunch">Sea Day Brunch</a> · <a class="ref" href="#v-guys">Guy's Burger</a> 11:30 AM · <a class="ref" href="#v-mdr">dining room</a> 6 PM</p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Everything popular happens at 10 AM. Drop Aria at the kids' club first, then ride the slides. The burger line peaks at noon; the pool empties again by 2:00 PM.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Camp Ocean is included all day, the late-night session is the paid part.</b> Decide at drop-off, not at 8 PM, and give them Aria's allergy line and your cabin number in writing.</span></p>
     <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Trade the burger for the free pasta bar at <a class="ref" href="#v-cucina-lunch">Cucina del Capitano</a>, the best-value meal on the ship.</p>
   </div>
   </article>
@@ -739,26 +752,30 @@ body.focus .hero-img{margin-top:0}
       <span class="n"><i>Day</i>3</span><span class="tg port"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v16"/><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1"/><path d="M9 11h6"/><circle cx="12" cy="4" r="2"/></svg>Port · Christmas</span>
       <h3><b>Fri 25 Dec</b> · Progreso</h3></div>
     
-    <p class="day-line">Beach day. Back on the pier by 3:30, on board by 4.</p>
+    <p class="day-line">Beach day. Back on the pier by 3:30 PM, on board by 4 PM.</p>
     <p class="wx"><svg class="ico wx-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><b>82° / 69°</b><span>rain 15%</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></p>
     <div class="day-body">
     
     
     
     <ol class="rail">
-      <li><time>06:30</time><span>Breakfast at <a class="ref" href="#v-blueiguana">BlueIguana</a> or the <a class="ref" href="#v-lido">Lido</a></span></li>
-      <li><time>08:00</time><span>Camp Ocean port-day hours. Check the Hub App.</span></li>
-      <li><time>08:30</time><span>Off the ship, or the excursion meet point</span></li>
-      <li><time>09:00</time><span>Ashore: <a class="ref" href="#p-progreso">Seahorse Beach Club</a>. Beach, pool and lunch included.</span></li>
-      <li><time>15:30</time><span>Back at the pier</span></li>
-      <li class="fx"><time>16:00</time><span>Back on board. Same clock as Texas.</span></li>
-      <li><time>16:30</time><span>The back-from-port ritual: <a class="ref" href="#v-pizza">pizza</a> and <a class="ref" href="#v-swirls">soft-serve</a></span></li>
-      <li class="fx"><time>18:00</time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
-      <li><time>19:45</time><span>Show or comedy, <a class="ref" href="#f-comedy">Punchliner</a></span></li>
-      <li><time>21:00</time><span>Christmas deck party</span></li>
+      <li><time data-t="06:30">6:30<i class="ap">AM</i></time><span>Breakfast at <a class="ref" href="#v-blueiguana">BlueIguana</a> or the <a class="ref" href="#v-lido">Lido</a></span></li>
+      <li><time data-t="07:30">7:30<i class="ap">AM</i></time><span>Camp Ocean sign-in, <a class="ref" href="#f-camp">6–8 group</a>. Port-day hours are shorter: check the Hub App.</span></li>
+      <li><time data-t="08:30">8:30<i class="ap">AM</i></time><span>Off the ship, or the excursion meet point. Bring the printed ticket.</span></li>
+      <li><time data-t="09:00">9:00<i class="ap">AM</i></time><span>Ashore: <a class="ref" href="#p-progreso">Seahorse Beach Club</a>. Beach, pool and lunch included.</span></li>
+      <li><time data-t="12:30">12:30<i class="ap">PM</i></time><span>Lunch at the club, already paid for. Order before the midday rush.</span></li>
+      <li><time data-t="14:00">2:00<i class="ap">PM</i></time><span>Pool or shade at the club. The sun is the whole day here.</span></li>
+      <li><time data-t="15:30">3:30<i class="ap">PM</i></time><span>Back at the pier</span></li>
+      <li class="fx"><time data-t="16:00">4:00<i class="ap">PM</i></time><span>Back on board. Same clock as Texas.</span></li>
+      <li><time data-t="16:30">4:30<i class="ap">PM</i></time><span>The back-from-port ritual: <a class="ref" href="#v-pizza">pizza</a> and <a class="ref" href="#v-swirls">soft-serve</a></span></li>
+      <li class="fx"><time data-t="18:00">6:00<i class="ap">PM</i></time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
+      <li><time data-t="19:45">7:45<i class="ap">PM</i></time><span>Show or comedy, <a class="ref" href="#f-comedy">Punchliner</a></span></li>
+      <li><time data-t="21:00">9:00<i class="ap">PM</i></time><span>Christmas deck party</span></li>
+      <li><time data-t="22:30">10:30<i class="ap">PM</i></time><span>One lap of the deck, then the cabin. Cozumel is tomorrow and it is the long day.</span></li>
     </ol>
-    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-blueiguana">BlueIguana</a> 6:30 · lunch at the beach club · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> 4:30</p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>The ship counts its own clock, not the one in town. Write 4:00 PM on your wrist and set an alarm for 15:30, then you can ignore both.</span></p>
+    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-blueiguana">BlueIguana</a> 6:30 AM · lunch at the beach club · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> 4:30 PM</p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>The ship counts its own clock, not the one in town. Write 4:00 PM on your wrist and set an alarm for 3:30 PM, then you can ignore both. The clock at the top of this page stays on ship time too.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Christmas Day ashore is quieter than you think.</b> Take refillable bottles, a hat and cash for tips; the club lunch is already paid, so buy nothing at the pier gate.</span></p>
     <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Culture instead of sand: a Mérida walk, or a cenote swim with lunch and a life jacket for Aria.</p>
   </div>
   </article>
@@ -776,19 +793,23 @@ body.focus .hero-img{margin-top:0}
     
     
     <ol class="rail">
-      <li><time>07:30</time><span>Quick breakfast at the <a class="ref" href="#v-deli">Carnival Deli</a>: toasted sandwiches</span></li>
-      <li><time>08:30</time><span>Off the ship, before the 9–10 queue</span></li>
-      <li><time>09:00</time><span>Ashore: <a class="ref" href="#p-cozumel">Chankanaab Beach Park</a>. Snorkel from the shore, sea-lion show, lagoon.</span></li>
-      <li><time>15:30</time><span>Back at the pier. The busiest re-boarding of the week.</span></li>
-      <li class="fx"><time>16:00</time><span>Back on board, ship time</span></li>
-      <li><time>16:30</time><span><a class="ref" href="#v-swirls">Swirls</a> and <a class="ref" href="#v-pizza">pizza</a>, feet up</span></li>
-      <li class="fx"><time>18:00</time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
-      <li><time>19:45</time><span>Playlist show</span></li>
-      <li><time>21:00</time><span>White Hot Night deck party</span></li>
-      <li><time>22:00</time><span>Nightcap: <a class="ref" href="#f-alchemy">Alchemy Bar</a>, name two flavours</span></li>
+      <li><time data-t="07:30">7:30<i class="ap">AM</i></time><span>Quick breakfast at the <a class="ref" href="#v-deli">Carnival Deli</a>: toasted sandwiches</span></li>
+      <li><time data-t="08:30">8:30<i class="ap">AM</i></time><span>Off the ship, before the 9–10 queue</span></li>
+      <li><time data-t="09:00">9:00<i class="ap">AM</i></time><span>Ashore: <a class="ref" href="#p-cozumel">Chankanaab Beach Park</a>. Snorkel from the shore, sea-lion show, lagoon.</span></li>
+      <li><time data-t="11:00">11:00<i class="ap">AM</i></time><span>Sea-lion show, then the lagoon. Times are on the board at the park gate.</span></li>
+      <li><time data-t="12:30">12:30<i class="ap">PM</i></time><span>Lunch ashore. Cash for the small places, cards for the big ones.</span></li>
+      <li><time data-t="15:30">3:30<i class="ap">PM</i></time><span>Back at the pier. The busiest re-boarding of the week.</span></li>
+      <li class="fx"><time data-t="16:00">4:00<i class="ap">PM</i></time><span>Back on board, ship time</span></li>
+      <li><time data-t="16:30">4:30<i class="ap">PM</i></time><span><a class="ref" href="#v-swirls">Swirls</a> and <a class="ref" href="#v-pizza">pizza</a>, feet up</span></li>
+      <li class="fx"><time data-t="18:00">6:00<i class="ap">PM</i></time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
+      <li><time data-t="19:45">7:45<i class="ap">PM</i></time><span>Playlist show</span></li>
+      <li><time data-t="21:00">9:00<i class="ap">PM</i></time><span>White Hot Night deck party. Wear white, even Aria.</span></li>
+      <li><time data-t="22:00">10:00<i class="ap">PM</i></time><span>Nightcap: <a class="ref" href="#f-alchemy">Alchemy Bar</a>, name two flavours</span></li>
+      <li><time data-t="22:30">10:30<i class="ap">PM</i></time><span>Deck movie for whoever is still awake</span></li>
     </ol>
-    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-deli">Deli</a> 7:30 · lunch ashore · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> 4:30</p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Your phone will jump to Cozumel time by itself. That is how people miss ships. Keep it on manual Galveston time and trust the gangway clock, not the phone.</span></p>
+    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-deli">Deli</a> 7:30 AM · lunch ashore · <a class="ref" href="#v-mdr">dining room</a> 6 PM · <a class="ref" href="#v-pizza">pizza</a> 4:30 PM</p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Your phone will jump to Cozumel time by itself. That is how people miss ships. Keep it on manual Galveston time and trust the gangway clock, not the phone. The clock at the top of this page already runs on ship time, whatever the phone thinks the time is.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Two clocks today.</b> The park runs on Cozumel time, the gangway on ship time: one hour apart. Set the alarm in ship time and check it against the gangway clock before you swim.</span></p>
     <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Swap the park for the <a class="ref" href="#p-cozumel">Fury catamaran</a> at $265.97, or a shore snorkel at Dzul-Ha.</p>
   </div>
   </article>
@@ -806,21 +827,24 @@ body.focus .hero-img{margin-top:0}
     
     
     <ol class="rail">
-      <li><time>06:30</time><span>One adult to the <a class="ref" href="#f-serenity">Serenity deck</a>, 21 and over, no children</span></li>
-      <li><time>08:00</time><span>Sea Day Brunch in the <a class="ref" href="#v-mdr">dining room</a></span></li>
-      <li><time>09:30</time><span>Camp Ocean drop-off, <a class="ref" href="#f-camp">6–8 group</a></span></li>
-      <li><time>10:00</time><span>WaterWorks, then the <a class="ref" href="#f-skycourse">SkyCourse</a> ropes</span></li>
-      <li><time>11:30</time><span>Lunch at the <a class="ref" href="#v-wok">Mongolian Wok</a>: stir-fry to order, the counter you have not tried</span></li>
-      <li><time>15:30</time><span>Kids' club show or scavenger hunt. Hub App.</span></li>
-      <li><time>16:30</time><span><a class="ref" href="#f-hasbro">Hasbro Game Show</a>. Arrive 20 minutes early, sit down front.</span></li>
-      <li><time>17:00</time><span>Pack, then dress</span></li>
-      <li class="fx"><time>18:00</time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
-      <li><time>19:45</time><span>Last production show</span></li>
-      <li><time>21:00</time><span>Family comedy at <a class="ref" href="#f-comedy">Punchliner</a></span></li>
-      <li><time>22:30</time><span>Bags out in the corridor, unless you carry your own</span></li>
+      <li><time data-t="06:30">6:30<i class="ap">AM</i></time><span>One adult to the <a class="ref" href="#f-serenity">Serenity deck</a>, 21 and over, no children</span></li>
+      <li><time data-t="08:00">8:00<i class="ap">AM</i></time><span>Sea Day Brunch in the <a class="ref" href="#v-mdr">dining room</a></span></li>
+      <li><time data-t="09:30">9:30<i class="ap">AM</i></time><span>Camp Ocean drop-off, <a class="ref" href="#f-camp">6–8 group</a></span></li>
+      <li><time data-t="10:00">10:00<i class="ap">AM</i></time><span>WaterWorks, then the <a class="ref" href="#f-skycourse">SkyCourse</a> ropes</span></li>
+      <li><time data-t="11:30">11:30<i class="ap">AM</i></time><span>Lunch at the <a class="ref" href="#v-wok">Mongolian Wok</a>: stir-fry to order, the counter you have not tried</span></li>
+      <li><time data-t="13:00">1:00<i class="ap">PM</i></time><span>Swap the adults: pool with Aria, then one hour of quiet</span></li>
+      <li><time data-t="15:00">3:00<i class="ap">PM</i></time><span>Afternoon tea in the dining room, free</span></li>
+      <li><time data-t="15:30">3:30<i class="ap">PM</i></time><span>Kids' club show or scavenger hunt. Hub App.</span></li>
+      <li><time data-t="16:30">4:30<i class="ap">PM</i></time><span><a class="ref" href="#f-hasbro">Hasbro Game Show</a>. Arrive 20 minutes early, sit down front.</span></li>
+      <li><time data-t="17:00">5:00<i class="ap">PM</i></time><span>Pack, then dress</span></li>
+      <li class="fx"><time data-t="18:00">6:00<i class="ap">PM</i></time><span>Dinner in the <a class="ref" href="#v-mdr">dining room</a></span></li>
+      <li><time data-t="19:45">7:45<i class="ap">PM</i></time><span>Last production show</span></li>
+      <li><time data-t="21:00">9:00<i class="ap">PM</i></time><span>Family comedy at <a class="ref" href="#f-comedy">Punchliner</a></span></li>
+      <li><time data-t="22:30">10:30<i class="ap">PM</i></time><span>Bags out in the corridor, unless you carry your own</span></li>
     </ol>
     <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-brunch">Sea Day Brunch</a> · <a class="ref" href="#v-wok">Mongolian Wok</a> · <a class="ref" href="#v-mdr">dining room</a> 6 PM · last-night <a class="ref" href="#v-pizza">pizza</a></p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Pack before dinner. Everyone waits until 22:30 and then the corridors are chaos. Bags go out at 22:30 sharp.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Pack before dinner. Everyone waits until 10:30 PM and then the corridors are chaos. Bags go out at 10:30 PM sharp.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Front row for Hasbro costs the pool.</b> Leave the water at 4:10 PM, dry off, and walk in: the lounge fills in ten minutes and the front rows go first.</span></p>
     <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Book <a class="ref" href="#v-cucina">Cucina del Capitano</a> for the final dinner: family-style pasta, the friendliest paid room.</p>
   </div>
   </article>
@@ -831,28 +855,32 @@ body.focus .hero-img{margin-top:0}
       <span class="n"><i>Day</i>6</span><span class="tg travel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>Home</span>
       <h3><b>Mon 28 Dec</b> · Galveston</h3></div>
     
-    <p class="day-line">Carry your own bags and be off by 9. Home by half past twelve.</p>
+    <p class="day-line">Carry your own bags and be off by 9 AM. Home by half past twelve.</p>
     <p class="wx"><svg class="ico wx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg><b>64° / 57°</b><span>rain 30%</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></p>
     <div class="day-body">
     
     
     
     <ol class="rail">
-      <li><time>06:30</time><span>Breakfast in the <a class="ref" href="#v-lido">Lido</a></span></li>
-      <li class="fx"><time>07:30</time><span>Self-assist: carry your own bags, first group off</span></li>
-      <li><time>09:00</time><span>Through customs, at the car</span></li>
-      <li><time>09:15</time><span>On the road. About 3 h 15 back to Pflugerville.</span></li>
+      <li><time data-t="06:30">6:30<i class="ap">AM</i></time><span>Breakfast in the <a class="ref" href="#v-lido">Lido</a></span></li>
+      <li><time data-t="07:00">7:00<i class="ap">AM</i></time><span>Everything except the carry-on by the cabin door</span></li>
+      <li class="fx"><time data-t="07:30">7:30<i class="ap">AM</i></time><span>Self-assist: carry your own bags, first group off</span></li>
+      <li><time data-t="08:30">8:30<i class="ap">AM</i></time><span>Checked bags called by zone, 8:30 AM to about 10:30 AM on the Hub App</span></li>
+      <li><time data-t="09:00">9:00<i class="ap">AM</i></time><span>Through customs, at the car</span></li>
+      <li><time data-t="09:15">9:15<i class="ap">AM</i></time><span>On the road. About 3 h 15 back to Pflugerville.</span></li>
+      <li><time data-t="12:30">12:30<i class="ap">PM</i></time><span>Home</span></li>
     </ol>
-    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-lido">Lido</a> at 6:30 · then road food</p>
-    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Self-assist means you carry your own bags off first, from 7:30. It sounds hard with a six-year-old and it is still the fastest way off the ship.</span></p>
-    <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Checked bags instead? Zones are called from 8:30 to about 10:30, and you are on the road by 11.</p>
+    <p class="eatline"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Eat today</b><a class="ref" href="#v-lido">Lido</a> at 6:30 AM · then road food</p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Self-assist means you carry your own bags off first, from 7:30 AM. It sounds hard with a six-year-old and it is still the fastest way off the ship.</span></p>
+    <p class="tip"><svg class="ico tip-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Keep a carry-on unpacked.</b> Medicines, chargers, one change of clothes and the car keys stay with you, never in the bag that goes in the corridor at 10:30 PM.</span></p>
+    <p class="vary"><b><svg class="ico label-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></svg>Change it up</b>Checked bags instead? Zones are called from 8:30 AM to about 10:30 AM, and you are on the road by 11 AM.</p>
   </div>
   </article>
   </div>
 
   <div class="warn">
     <h3>The one clash</h3>
-    <p>Dinner ends about 19:30 and the early show starts about 19:30. Ask on day 1 for a table by the door, then walk straight to the lounge. Or take the comedy club that night instead.</p>
+    <p>Dinner ends about 7:30 PM and the early show starts about 7:30 PM. Ask on day 1 for a table by the door, then walk straight to the lounge. Or take the comedy club that night instead.</p>
   </div>
 </section>
 
@@ -866,32 +894,32 @@ body.focus .hero-img{margin-top:0}
 
     <div class="row" id="f-camp">
       <span class="nm">Camp Ocean <span class="ds">Aria's free kids club, 6–8 group. Register on day 1. The more she goes, the more of the ship you get.</span></span>
-      <a class="when" href="#d1">D1 16:00</a>
+      <a class="when" href="#d1">D1 4:00 PM</a>
     </div>
 
     <div class="row" id="f-serenity">
       <span class="nm">Serenity deck <span class="ds">21 and over, no children, free. One adult at a time, swap an hour.</span></span>
-      <a class="when" href="#d5">D5 06:30</a>
+      <a class="when" href="#d5">D5 6:30 AM</a>
     </div>
 
     <div class="row" id="f-hasbro">
       <span class="nm">Hasbro Game Show <span class="ds">Family game show. Arrive 20 minutes early and sit down front.</span></span>
-      <a class="when" href="#d5">D5 16:30</a>
+      <a class="when" href="#d5">D5 4:30 PM</a>
     </div>
 
     <div class="row" id="f-seuss">
       <span class="nm">Seuss at Sea <span class="ds">Dr. Seuss activities for Aria, included. Times in the Hub App.</span></span>
-      <a class="when" href="#d2">D2 15:00</a>
+      <a class="when" href="#d2">D2 3:00 PM</a>
     </div>
 
     <div class="row" id="f-skycourse">
       <span class="nm">SkyCourse ropes <span class="ds">Ropes course over SportSquare. Height limits unconfirmed, ask on deck.</span></span>
-      <a class="when" href="#d5">D5 10:00</a>
+      <a class="when" href="#d5">D5 10:00 AM</a>
     </div>
 
     <div class="row" id="f-sport">
       <span class="nm">SportSquare <span class="ds">Mini golf, ping-pong, foosball, basketball. Free and empty before lunch.</span></span>
-      <a class="when" href="#d2">D2 10:00</a>
+      <a class="when" href="#d2">D2 10:00 AM</a>
     </div>
 
     <div class="row" id="f-comedy">
@@ -901,22 +929,22 @@ body.focus .hero-img{margin-top:0}
 
     <div class="row" id="f-redfrog">
       <span class="nm">RedFrog Pub <span class="ds">The best sail-away pint on the ship, one deck up from the sail-away crowd.</span></span>
-      <a class="when" href="#d1">D1 15:20</a>
+      <a class="when" href="#d1">D1 3:20 PM</a>
     </div>
 
     <div class="row" id="f-alchemy">
       <span class="nm">Alchemy Bar <span class="ds">Name two flavours and the bartender invents the drink. Best after the deck party.</span></span>
-      <a class="when" href="#d4">D4 22:00</a>
+      <a class="when" href="#d4">D4 10:00 PM</a>
     </div>
 
     <div class="row" id="f-piano">
       <span class="nm">Piano Bar 88 <span class="ds">Late, loud, adults. Once Aria is asleep in Camp Ocean or the cabin.</span></span>
-      <a class="when" href="#d2">D2 22:30</a>
+      <a class="when" href="#d2">D2 10:30 PM</a>
     </div>
 
     <div class="row" id="f-bonsai">
       <span class="nm">Bonsai Sushi <span class="ds">À la carte, walk-up. Cheapest way to try it, and quicker than a sit-down dinner.</span></span>
-      <a class="when" href="#d5">D5 12:00</a>
+      <a class="when" href="#d5">D5 12:00 PM</a>
     </div>
 
     <div class="row" id="f-spa">
@@ -938,33 +966,33 @@ body.focus .hero-img{margin-top:0}
   </div>
 
   <div class="card">
-    <div class="lbl" style="padding:0 0 6px">Breakfast · 07:00–10:00</div>
+    <div class="lbl" style="padding:0 0 6px">Breakfast · 7:00–10:00 AM</div>
     <div class="rows">
       <div class="row" id="v-blueiguana">
-        <span class="nm">BlueIguana Cantina <span class="pill ok">free</span><span class="ds">Breakfast burritos and huevos rancheros, made to order. Best free breakfast on board, shortest queue before 8:30. <a class="ref" href="#d1">Day 1</a> · <a class="ref" href="#d3">Day 3</a></span></span>
-        <span class="pr">07:00</span>
+        <span class="nm">BlueIguana Cantina <span class="pill ok">free</span><span class="ds">Breakfast burritos and huevos rancheros, made to order. Best free breakfast on board, shortest queue before 8:30 AM. <a class="ref" href="#d1">Day 1</a> · <a class="ref" href="#d3">Day 3</a></span></span>
+        <span class="pr">7:00<i class="ap">AM</i></span>
       </div>
       <div class="row" id="v-brunch">
-        <span class="nm">Sea Day Brunch <span class="pill ok">free</span><span class="ds">Sea days only in the dining room, serves to noon. Steak and eggs, eggs benedict, pancakes. Be seated by 9:30. <a class="ref" href="#d2">Day 2</a> · <a class="ref" href="#d5">Day 5</a></span></span>
-        <span class="pr">to 12:00</span>
+        <span class="nm">Sea Day Brunch <span class="pill ok">free</span><span class="ds">Sea days only in the dining room, serves to noon. Steak and eggs, eggs benedict, pancakes. Be seated by 9:30 AM. <a class="ref" href="#d2">Day 2</a> · <a class="ref" href="#d5">Day 5</a></span></span>
+        <span class="pr">to noon</span>
       </div>
       <div class="row" id="v-lido">
         <span class="nm">Lido Marketplace <span class="pill ok">free</span><span class="ds">Full buffet, omelette station, fruit. Fastest when Aria wants cereal and you want coffee now. <a class="ref" href="#d3">Day 3</a> · <a class="ref" href="#d6">Day 6</a></span></span>
-        <span class="pr">07:00</span>
+        <span class="pr">7:00<i class="ap">AM</i></span>
       </div>
       <div class="row" id="v-roomservice">
         <span class="nm">Room service <span class="pill ok">free</span><span class="ds">Continental breakfast on the balcony. Order the night before, eat before Aria wakes. <a class="ref" href="#d2">Day 2</a></span></span>
-        <span class="pr">06:30</span>
+        <span class="pr">6:30<i class="ap">AM</i></span>
       </div>
     </div>
   </div>
 
   <div class="card" style="margin-top:12px">
-    <div class="lbl" style="padding:0 0 6px">Lunch · 11:30–14:30</div>
+    <div class="lbl" style="padding:0 0 6px">Lunch · 11:30 AM–2:30 PM</div>
     <div class="rows">
       <div class="row" id="v-guys">
-        <span class="nm">Guy's Burger Joint <span class="pill ok">free</span><span class="ds">The one everyone queues for. Go at 11:00 or after 14:00, never at noon. <a class="ref" href="#d2">Day 2</a></span></span>
-        <span class="pr">11:00</span>
+        <span class="nm">Guy's Burger Joint <span class="pill ok">free</span><span class="ds">The one everyone queues for. Go at 11:00 AM or after 2:00 PM, never at noon. <a class="ref" href="#d2">Day 2</a></span></span>
+        <span class="pr">11:00<i class="ap">AM</i></span>
       </div>
       <div class="row" id="v-cucina-lunch">
         <span class="nm">Cucina del Capitano, pasta bar <span class="pill ok">free at lunch</span><span class="ds">Made-to-order pasta on sea days. The same room is a paid restaurant at dinner. Best-value meal on the ship. <a class="ref" href="#d2">Day 2</a></span></span>
@@ -972,29 +1000,29 @@ body.focus .hero-img{margin-top:0}
       </div>
       <div class="row" id="v-wok">
         <span class="nm">Mongolian Wok <span class="pill ok">free</span><span class="ds">Stir-fry to order. The queue moves slowly, so pick it on a sea day with nothing timed. <a class="ref" href="#d5">Day 5</a></span></span>
-        <span class="pr">12:00</span>
+        <span class="pr">12:00<i class="ap">PM</i></span>
       </div>
       <div class="row" id="v-pig">
         <span class="nm">Guy's Pig &amp; Anchor Bar-B-Que <span class="pill ok">free</span><span class="ds">Smokehouse plates on sea days. Go early, it runs out. <a class="ref" href="#d5">Day 5</a></span></span>
-        <span class="pr">11:30</span>
+        <span class="pr">11:30<i class="ap">AM</i></span>
       </div>
       <div class="row" id="v-deli">
-        <span class="nm">Carnival Deli <span class="pill ok">free</span><span class="ds">Toasted sandwiches, quick. The answer on a port morning when you walk off at 08:30. <a class="ref" href="#d4">Day 4</a></span></span>
-        <span class="pr">07:30</span>
+        <span class="nm">Carnival Deli <span class="pill ok">free</span><span class="ds">Toasted sandwiches, quick. The answer on a port morning when you walk off at 8:30 AM. <a class="ref" href="#d4">Day 4</a></span></span>
+        <span class="pr">7:30<i class="ap">AM</i></span>
       </div>
       <div class="row" id="v-bonsai">
         <span class="nm">Bonsai Sushi <span class="pill ">à la carte</span><span class="ds">Walk-up is the cheapest way to try it. Two rolls each, then dinner as usual. <a class="ref" href="#d5">Day 5</a></span></span>
-        <span class="pr">12:00</span>
+        <span class="pr">12:00<i class="ap">PM</i></span>
       </div>
     </div>
   </div>
 
   <div class="card" style="margin-top:12px">
-    <div class="lbl" style="padding:0 0 6px">Dinner · early dining 18:00</div>
+    <div class="lbl" style="padding:0 0 6px">Dinner · early dining 6:00 PM</div>
     <div class="rows">
       <div class="row" id="v-mdr">
         <span class="nm">Main dining room <span class="pill ink">every night</span><span class="ds">Same table, same waiters, kid menu. They learn Aria's order by night two. Ask on night one for a table near the door. <a class="ref" href="#d1">Day 1</a> · <a class="ref" href="#d2">Day 2</a> · <a class="ref" href="#d3">Day 3</a> · <a class="ref" href="#d4">Day 4</a> · <a class="ref" href="#d5">Day 5</a></span></span>
-        <span class="pr">18:00</span>
+        <span class="pr">6:00 PM</span>
       </div>
       <div class="row" id="v-cucina">
         <span class="nm">Cucina del Capitano, dinner <span class="pill ">extra</span><span class="ds">Family-style Italian, the most child-friendly paid room. Worth exactly one night. <a class="ref" href="#d5">Day 5</a></span></span>
@@ -1015,12 +1043,12 @@ body.focus .hero-img{margin-top:0}
     <div class="lbl" style="padding:0 0 6px">All day, and the in-between hours</div>
     <div class="rows">
       <div class="row" id="v-pizza">
-        <span class="nm">Pizzeria del Capitano <span class="pill ok">free</span><span class="ds">Open late. The answer when you come back from a port at 16:00 and dinner is at 18:00. <a class="ref" href="#d1">Day 1</a> · <a class="ref" href="#d3">Day 3</a> · <a class="ref" href="#d4">Day 4</a></span></span>
+        <span class="nm">Pizzeria del Capitano <span class="pill ok">free</span><span class="ds">Open late. The answer when you come back from a port at 4:00 PM and dinner is at 6:00 PM. <a class="ref" href="#d1">Day 1</a> · <a class="ref" href="#d3">Day 3</a> · <a class="ref" href="#d4">Day 4</a></span></span>
         <span class="pr">all day</span>
       </div>
       <div class="row" id="v-swirls">
         <span class="nm">Swirls <span class="pill ok">free</span><span class="ds">Soft-serve all afternoon. Aria's daily stop. <a class="ref" href="#d2">Day 2</a> · <a class="ref" href="#d4">Day 4</a></span></span>
-        <span class="pr">15:00</span>
+        <span class="pr">3:00 PM</span>
       </div>
       <div class="row" id="v-drinks">
         <span class="nm">Coffee, tea, lemonade, iced tea <span class="pill ok">free</span><span class="ds">24 hours in the Lido. No drink package needed to stay hydrated.</span></span>
@@ -1069,7 +1097,7 @@ body.focus .hero-img{margin-top:0}
   <div class="sh" style="margin-top:26px"><h2 style="font-size:22px">Don't buy</h2></div>
   <ul class="rules">
     <li><b>Drink package, $575.</b> Break-even is five or six drinks each, every day. With a six-year-old and a 6 PM dinner, no.</li>
-    <li><b>Faster To The Fun, $135.</b> The free 10:30 slot plus walking off with your own bags covers it.</li>
+    <li><b>Faster To The Fun, $135.</b> The free 10:30 AM slot plus walking off with your own bags covers it.</li>
     <li><b>More internet, $102 and up.</b> Two phones are already paid for. Aria has none, which is right.</li>
     <li><b>Spa, steakhouse, chef's table.</b> The gym, the Serenity deck and the dining room are free.</li>
     <li><b>Arcade.</b> Costs per game. Set Aria a $20 limit before she walks in.</li>
@@ -1209,7 +1237,7 @@ body.focus .hero-img{margin-top:0}
   <div class="warn">
     <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Ship time, always</h3>
     <p>Everything on board runs on Galveston time, all week. Progreso matches it. Cozumel is one hour ahead, and that is the port where people miss the ship.</p>
-    <p>Your phone will switch networks and change itself. Keep it on manual Galveston time, and trust the gangway clock, not the phone.</p>
+    <p>Your phone will switch networks and change itself. Keep it on manual Galveston time, and trust the gangway clock, not the phone. If you forget, the clock at the top of this page is always ship time.</p>
   </div>
 
   <h3 class="grp">Before you board</h3>
@@ -1219,7 +1247,7 @@ body.focus .hero-img{margin-top:0}
     <li><b>One unlocked bag per person</b>, zipper closure, max 16 in high × 24 in wide lying flat. Unlocked because security screens every bag.</li>
     <li>Hand the suitcases to the porter at the terminal, <b>not at the parking lot</b>. Keep passports, medicines and swimsuits in the carry-on.</li>
     <li><b>Muster drill is compulsory.</b> Watch the safety video in the app, then check in at your station. The station closes before departure.</li>
-    <li>Your arrival slot is <b>10:30–12:00</b>. Turning up inside it is the free version of priority boarding.</li>
+    <li>Your arrival slot is <b>10:30 AM–12:00 PM</b>. Turning up inside it is the free version of priority boarding.</li>
   </ul>
 
     <h3 class="grp">Drinks you may carry</h3>
@@ -1358,7 +1386,7 @@ body.focus .hero-img{margin-top:0}
   <h3 class="grp">Coming home</h3>
   <ul class="rules">
     <li><b>No fresh food or plants off the ship</b> in Galveston. Declare anything you bought.</li>
-    <li><b>Self-assist</b> means carrying your own bags off from 7:30. Checked bags are called by zone from 8:30 to about 10:30, on the Hub App.</li>
+    <li><b>Self-assist</b> means carrying your own bags off from 7:30 AM. Checked bags are called by zone from 8:30 AM to about 10:30 AM, on the Hub App.</li>
   </ul>
 </section>
 
@@ -1442,7 +1470,16 @@ body.focus .hero-img{margin-top:0}
   var now = new Date();
   var dayMs = 864e5;
   var DAY = dayMs;
-  var startOf = function (d) { return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); };
+  /* Ship time is Galveston time all week (CST, no DST between 23 and 28 Dec).
+     Read the clock through this shift so it stays right when the phone jumps
+     to Cozumel time, which is one hour ahead. */
+  var SHIP_UTC = -6;
+  function shipOf(d) { return new Date(d.getTime() + SHIP_UTC * 3600000); }
+  function shipNow() { return shipOf(new Date()); }
+  var startOf = function (d) {
+    var x = shipOf(d);
+    return Date.UTC(x.getUTCFullYear(), x.getUTCMonth(), x.getUTCDate());
+  };
   var days = 0;
   var tripDay = 0;
   var countEl = document.getElementById("count");
@@ -1464,7 +1501,7 @@ body.focus .hero-img{margin-top:0}
   }
 
   /* ---------- the "now" strip: next fixed moment, live ---------- */
-  var PLAN = {"1":[["10:30","Arrival slot, security and board"],["15:00","Muster drill"],["15:30","Sail away"],["18:00","Dinner"],["21:00","Family comedy"],["22:00","Deck movie"]],"2":[["08:00","Sea Day Brunch"],["09:30","Camp Ocean drop-off"],["18:00","Dinner"],["19:45","Playlist show"],["21:00","Family comedy"],["22:00","Deck movie"]],"3":[["08:30","Off the ship"],["15:30","Back at the pier"],["16:00","Back on board"],["18:00","Dinner"],["21:00","Christmas deck party"]],"4":[["07:30","Breakfast at the Deli"],["08:30","Off the ship"],["15:30","Back at the pier"],["16:00","Back on board"],["18:00","Dinner"],["19:45","Playlist show"],["21:00","White Hot Night"]],"5":[["08:00","Sea Day Brunch"],["09:30","Camp Ocean drop-off"],["16:30","Hasbro Game Show"],["18:00","Dinner"],["19:45","Last show"],["22:30","Bags out"]],"6":[["06:30","Breakfast"],["07:30","Walk off with your bags"],["09:00","Through customs"],["09:15","On the road"]]};
+  var PLAN = {"1":[["06:00","Leave Pflugerville. About 3 h 15 to Galveston…"],["09:00","Fuel and coffee in Galveston, then straight to…"],["09:15","Park at Lot 1, 325 29th Street. Already paid…"],["09:30","Walk to Pier 1, a short block from Lot 1"],["10:30","Arrival slot, security, check-in, board"],["12:00","Cabins open: drop the bags, meet the steward…"],["13:30","Lunch at BlueIguana Cantina: tacos, burritos…"],["15:00","Muster drill: watch the video, check in at your…"],["15:30","Sail away from the top deck, with a pint from…"],["16:00","Camp Ocean sign-up for Aria, the 6–8 group"],["17:00","Walk the ship once: WaterWorks and SportSquare…"],["18:00","Dinner in the main dining room. Ask for a table…"],["19:30","Welcome show in the main lounge. Doors 30…"],["21:00","Family comedy at Punchliner"],["22:00","Deck movie, then a slice from Pizzeria del…"],["23:00","Cabin. Tomorrow is the big sea day."]],"2":[["06:30","One adult only: gym or the Serenity deck. The…"],["08:00","Sea Day Brunch in the dining room: steak and…"],["09:30","Camp Ocean drop-off, 6–8 group"],["10:00","WaterWorks: the 320 ft Twister slide, then mini…"],["11:00","SkyCourse ropes, while the queue is still short"],["11:30","Lunch at Guy's Burger Joint before the noon…"],["14:00","Pool, then soft-serve at Swirls. The pool…"],["15:00","Christmas Eve activities. Pick from the Hub…"],["16:30","Afternoon tea in the dining room. Sea days…"],["17:30","Back to the cabin to dress: this is the likely…"],["18:00","Dinner, likely Cruise Elegant. No swimwear, no…"],["19:25","Be seated in the show lounge. It fills up."],["19:45","Playlist show"],["21:00","PG comedy at Punchliner, then a deck movie"],["22:00","Dive-In movie under the stars. Bring a towel."],["23:00","Piano Bar 88, if Aria is asleep and one of you…"]],"3":[["06:30","Breakfast at BlueIguana or the Lido"],["07:30","Camp Ocean port-day check-in, 7:30 to 8:30 AM…"],["08:30","Off the ship, or the excursion meet point…"],["09:00","Ashore: Seahorse Beach Club. Beach, pool and…"],["12:30","Lunch at the club, already paid for. Order…"],["14:00","Pool or shade at the club. The sun is the whole…"],["15:30","Back at the pier"],["16:00","Back on board. Same clock as Texas."],["16:30","The back-from-port ritual: pizza and soft-serve"],["18:00","Dinner in the dining room"],["19:45","Show or comedy, Punchliner"],["21:00","Christmas deck party"],["22:30","One lap of the deck, then the cabin. Cozumel is…"]],"4":[["07:30","Quick breakfast at the Carnival Deli: toasted…"],["08:30","Off the ship, before the 9–10 queue"],["09:00","Ashore: Chankanaab Beach Park. Snorkel from the…"],["11:00","Sea-lion show, then the lagoon. Times are on…"],["12:30","Lunch ashore. Cash for the small places, cards…"],["15:30","Back at the pier. The busiest re-boarding of…"],["16:00","Back on board, ship time"],["16:30","Swirls and pizza, feet up"],["18:00","Dinner in the dining room"],["19:45","Playlist show"],["21:00","White Hot Night deck party. Wear white, even…"],["22:00","Nightcap: Alchemy Bar, name two flavours"],["22:30","Deck movie for whoever is still awake"]],"5":[["06:30","One adult to the Serenity deck, 21 and over, no…"],["08:00","Sea Day Brunch in the dining room"],["09:30","Camp Ocean drop-off, 6–8 group"],["10:00","WaterWorks, then the SkyCourse ropes"],["11:30","Lunch at the Mongolian Wok: stir-fry to order…"],["13:00","Swap the adults: pool with Aria, then one hour…"],["15:00","Afternoon tea in the dining room, free"],["15:30","Kids' club show or scavenger hunt. Hub App."],["16:30","Hasbro Game Show. Arrive 20 minutes early, sit…"],["17:00","Pack, then dress"],["18:00","Dinner in the dining room"],["19:45","Last production show"],["21:00","Family comedy at Punchliner"],["22:30","Bags out in the corridor, unless you carry your…"]],"6":[["06:30","Breakfast in the Lido"],["07:00","Everything except the carry-on by the cabin door"],["07:30","Self-assist: carry your own bags, first group…"],["08:30","Checked bags called by zone, 8:30 to about…"],["09:00","Through customs, at the car"],["09:15","On the road. About 3 h 15 back to Pflugerville."],["12:30","Home"]]};
   var DATES = ["2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28"];
   var nowK = document.querySelector(".now-k");
   var nowLead = document.getElementById("now-lead");
@@ -1477,9 +1514,13 @@ body.focus .hero-img{margin-top:0}
     var p = t.split(":");
     return Number(p[0]) * 60 + Number(p[1]);
   }
+  function ampm(t) {
+    var p = t.split(":"), h = Number(p[0]);
+    return (h % 12 || 12) + ":" + p[1] + (h < 12 ? " AM" : " PM");
+  }
   function clock(d) {
-    var h = d.getHours(), m = d.getMinutes();
-    return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m;
+    var h = d.getUTCHours(), m = d.getUTCMinutes();
+    return ampm((h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m);
   }
   function inWords(mins) {
     if (mins < 1) return "now";
@@ -1490,7 +1531,8 @@ body.focus .hero-img{margin-top:0}
   function nextUp() {
     if (!tripDay) return null;
     var list = PLAN[tripDay] || [];
-    var minsNow = now.getHours() * 60 + now.getMinutes();
+    var s = shipNow();
+    var minsNow = s.getUTCHours() * 60 + s.getUTCMinutes();
     for (var i = 0; i < list.length; i++) {
       var m = minutes(list[i][0]);
       if (m >= minsNow) return { day: tripDay, time: list[i][0], label: list[i][1], mins: m - minsNow, rest: list.length - i - 1 };
@@ -1504,7 +1546,7 @@ body.focus .hero-img{margin-top:0}
     if (!card) return;
     [].slice.call(card.querySelectorAll(".rail li")).forEach(function (li) {
       var t = li.querySelector("time");
-      if (t && t.textContent === time && !li.classList.contains("next")) li.classList.add("next");
+      if (t && (t.getAttribute("data-t") || t.textContent) === time && !li.classList.contains("next")) li.classList.add("next");
     });
   }
   function renderNow() {
@@ -1512,14 +1554,14 @@ body.focus .hero-img{margin-top:0}
     if (tripDay) {
       var n = nextUp();
       if (nowLead) nowLead.textContent = "Day " + tripDay + " · " + dateLabel();
-      if (nowK) nowK.textContent = "Ship " + clock(new Date());
+      if (nowK) nowK.textContent = "Ship " + clock(shipNow());
       if (n) {
-        if (nowSub) nowSub.textContent = n.time + " " + n.label + " · " + inWords(n.mins);
+        if (nowSub) nowSub.textContent = ampm(n.time) + " " + n.label + " · " + inWords(n.mins);
         markNext(tripDay, n.time);
       } else {
         var tomorrow = tripDay < 6 ? PLAN[tripDay + 1][0] : null;
         if (nowSub) nowSub.textContent = tomorrow
-          ? "Today is done · tomorrow " + tomorrow[0] + " " + tomorrow[1]
+          ? "Today is done · tomorrow " + ampm(tomorrow[0]) + " " + tomorrow[1]
           : "You should be off the ship · home by 12:30";
         markNext(0);
       }
@@ -1650,7 +1692,7 @@ body.focus .hero-img{margin-top:0}
     var card = li.closest(".day");
     var t = li.querySelector("time");
     if (!card || !t) return;
-    var key = "row-" + card.id + "-" + t.textContent.trim();
+    var key = "row-" + card.id + "-" + (t.getAttribute("data-t") || t.textContent.trim());
     li.classList.toggle("done", localStorage.getItem(key) === "1");
     li.addEventListener("click", function (e) {
       if (e.target.closest("a")) return;
